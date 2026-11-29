@@ -54,18 +54,31 @@ extern int yydebug;
     YYEOF = 0,                     /* "end of file"  */
     YYerror = 256,                 /* error  */
     YYUNDEF = 257,                 /* "invalid token"  */
-    CABECERA = 258,                /* CABECERA  */
-    CONST = 259,                   /* CONST  */
-    INT = 260,                     /* INT  */
-    DOUBLE = 261,                  /* DOUBLE  */
-    RETURN = 262,                  /* RETURN  */
-    MAIN = 263,                    /* MAIN  */
-    PRINTF = 264,                  /* PRINTF  */
-    TEXTO = 265,                   /* TEXTO  */
-    ENTERO = 266,                  /* ENTERO  */
-    DECIMAL = 267,                 /* DECIMAL  */
-    INVALIDO = 268,                /* INVALIDO  */
-    ID = 269                       /* ID  */
+    CABECERA = 258,                /* "#include"  */
+    DEFINE = 259,                  /* "#define"  */
+    CONST = 260,                   /* "const"  */
+    INT = 261,                     /* "int"  */
+    DOUBLE = 262,                  /* "double"  */
+    RETURN = 263,                  /* "return"  */
+    MAIN = 264,                    /* "main"  */
+    PRINTF = 265,                  /* "printf"  */
+    IF = 266,                      /* "if"  */
+    ELSE = 267,                    /* "else"  */
+    WHILE = 268,                   /* "while"  */
+    TEXTO = 269,                   /* "cadena"  */
+    ENTERO = 270,                  /* "entero"  */
+    DECIMAL = 271,                 /* "decimal"  */
+    IGUAL = 272,                   /* "=="  */
+    DIFERENTE = 273,               /* "!="  */
+    MENOR = 274,                   /* "<"  */
+    MENOR_IGUAL = 275,             /* "<="  */
+    MAYOR = 276,                   /* ">"  */
+    MAYOR_IGUAL = 277,             /* ">="  */
+    AND = 278,                     /* "&&"  */
+    OR = 279,                      /* "||"  */
+    NOT = 280,                     /* "!"  */
+    ID = 281,                      /* "identificador"  */
+    UMINUS = 282                   /* UMINUS  */
   };
   typedef enum yytokentype yytoken_kind_t;
 #endif
@@ -74,10 +87,10 @@ extern int yydebug;
 #if ! defined YYSTYPE && ! defined YYSTYPE_IS_DECLARED
 union YYSTYPE
 {
-#line 26 "parser.y"
+#line 43 "parser.y"
  char nombre[64]; char lista[33]; int tipo; 
 
-#line 81 "parser.tab.h"
+#line 94 "parser.tab.h"
 
 };
 typedef union YYSTYPE YYSTYPE;
